@@ -2,6 +2,8 @@
 
 This is a Sales Dashboard created using Power BI to analyze sales performance.
 
+![Dashboard](screenshot.png)
+
 ### ✨ Features
 - Total Sales & Profit Analysis
 - Sales by Region / Category
